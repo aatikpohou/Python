@@ -1,6 +1,7 @@
 import pytest
 from television import*
 
+    """Test class for television class, checks errors in code"""
 class Test:
 
     def setup_method(self):
@@ -30,6 +31,9 @@ class Test:
 
         self.tv1.mute()
         assert self.tv1.__str__() == "Power = True, Channel = 0, Volume = 1"
+
+        self.tv1.mute()
+        assert self.tv1.__str__() == "Power = False, Channel = 0, Volume = 0"
 
     def test_channel_up(self):
         self.tv1.channel_up()
